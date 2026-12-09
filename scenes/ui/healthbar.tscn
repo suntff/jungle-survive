@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://wbuwtdbm03qw"]
+
+[ext_resource type="Texture2D" uid="uid://b5iojmxmffgw" path="res://assets/sprites/healthbar/Hearts.png" id="1_dg8ws"]
+[ext_resource type="Script" uid="uid://chfybph6y7pys" path="res://scripts/healthbar.gd" id="1_fmdfm"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dg8ws"]
+atlas = ExtResource("1_dg8ws")
+region = Rect2(0, 0, 64, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fmdfm"]
+atlas = ExtResource("1_dg8ws")
+region = Rect2(0, 16, 64, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3lb2x"]
+atlas = ExtResource("1_dg8ws")
+region = Rect2(0, 32, 64, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cwqex"]
+atlas = ExtResource("1_dg8ws")
+region = Rect2(0, 48, 64, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_resmf"]
+atlas = ExtResource("1_dg8ws")
+region = Rect2(0, 64, 64, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_46peg"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dg8ws")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fmdfm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3lb2x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cwqex")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_resmf")
+}],
+"loop": false,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="HealthBar" type="CanvasLayer" unique_id=1587009313]
+script = ExtResource("1_fmdfm")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2116571021]
+position = Vector2(62, 21)
+scale = Vector2(1.3125, 1.46875)
+sprite_frames = SubResource("SpriteFrames_46peg")

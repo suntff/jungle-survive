@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://djhmud5odyysu"]
+
+[ext_resource type="AudioStream" uid="uid://br7q7htli3gkh" path="res://assets/audio/coins_gather_small.wav" id="1_8r0gv"]
+[ext_resource type="AudioStream" uid="uid://dpdpgifrx4ril" path="res://assets/audio/sword_slice.wav" id="2_yg83f"]
+[ext_resource type="AudioStream" uid="uid://y8f2e5haynv" path="res://assets/audio/select_1.wav" id="3_nomiu"]
+[ext_resource type="AudioStream" uid="uid://dh42t1kjpbvbv" path="res://assets/audio/8_bit_level_complete.wav" id="4_qut4w"]
+
+[node name="Sounds" type="Node2D" unique_id=596655331]
+
+[node name="CoinSound" type="AudioStreamPlayer2D" parent="." unique_id=915184069]
+stream = ExtResource("1_8r0gv")
+bus = &"SFX"
+volume_db = -6.0
+
+[node name="HitSound" type="AudioStreamPlayer2D" parent="." unique_id=1643989106]
+stream = ExtResource("2_yg83f")
+bus = &"SFX"
+volume_db = -6.0
+
+[node name="ClickSound" type="AudioStreamPlayer2D" parent="." unique_id=1916736885]
+stream = ExtResource("3_nomiu")
+bus = &"SFX"
+volume_db = 11.0
+
+[node name="GameOverSound" type="AudioStreamPlayer2D" parent="." unique_id=1460633741]
+stream = ExtResource("4_qut4w")
+bus = &"SFX"
+volume_db = 3.0

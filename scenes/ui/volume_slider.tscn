@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://1c88m8fmi4rx"]
+
+[node name="VolumeSlider" type="HSlider"]
+layout_mode = 0
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = -125.0
+offset_top = -102.0
+offset_right = 125.0
+offset_bottom = -76.0
+min_value = -24.0
+max_value = 0.0
+step = 1.0
+value = -5.0

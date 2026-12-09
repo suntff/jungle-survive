@@ -1,0 +1,30 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Jungle Survivor"
+run/main_scene="uid://crt4hoywriq0y"
+config/features=PackedStringArray("4.7", "Mobile")
+config/icon="res://assets/icons/project_icon.svg"
+
+[autoload]
+
+DatabaseManager="*res://scripts/database_manager.gd"
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+
+textures/canvas_textures/default_texture_filter=0
+rendering_device/driver.windows="d3d12"
+renderer/rendering_method="mobile"

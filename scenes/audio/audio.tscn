@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://djhcob8yrxpkj"]
+
+[ext_resource type="PackedScene" uid="uid://b0ga881my7jpp" path="res://scenes/audio/music.tscn" id="1_bwtr5"]
+[ext_resource type="PackedScene" uid="uid://djhmud5odyysu" path="res://scenes/audio/sounds.tscn" id="2_f5a2e"]
+
+[node name="Audio" type="Node2D" unique_id=1312726989]
+
+[node name="Music" parent="." unique_id=724924220 instance=ExtResource("1_bwtr5")]
+
+[node name="Sounds" parent="." unique_id=596655331 instance=ExtResource("2_f5a2e")]

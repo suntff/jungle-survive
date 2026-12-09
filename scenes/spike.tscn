@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://brqaygcrq0vab"]
+
+[ext_resource type="Script" uid="uid://clv12y6l7qv2r" path="res://scripts/game/spike.gd" id="1_0in6r"]
+[ext_resource type="Texture2D" uid="uid://b7mhqfmao3pdj" path="res://assets/sprites/spike/Individual Spike.png" id="1_ks0ch"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0in6r"]
+atlas = ExtResource("1_ks0ch")
+region = Rect2(0, 0, 17, 9)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_65rg6"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0in6r")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[node name="Spike" type="Area2D" unique_id=1629493400]
+script = ExtResource("1_0in6r")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=296992140]
+sprite_frames = SubResource("SpriteFrames_65rg6")
+animation = &"idle"
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1427904734]
+position = Vector2(0, 4.172325e-07)
+polygon = PackedVector2Array(0, -9, 13, 9, -13, 9)
+
+[node name="WarningSound" type="AudioStreamPlayer" parent="."]
+bus = &"SFX"
+volume_db = -6.0

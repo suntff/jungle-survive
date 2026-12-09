@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://crt4hoywriq0y"]
+
+[ext_resource type="Script" uid="uid://c6rhuch04utr5" path="res://scripts/main.gd" id="1_tbgi4"]
+[ext_resource type="PackedScene" uid="uid://b4odvrbn0rmiy" path="res://scenes/parallax_background.tscn" id="2_tefeu"]
+[ext_resource type="PackedScene" uid="uid://5jpxrhsugdrf" path="res://scenes/game/game.tscn" id="3_o6xl0"]
+[ext_resource type="PackedScene" uid="uid://djhcob8yrxpkj" path="res://scenes/audio/audio.tscn" id="4_tipki"]
+[ext_resource type="PackedScene" uid="uid://coj3uniubnlub" path="res://scenes/ui/ui.tscn" id="5_85g3d"]
+
+[node name="Main" type="Node2D" unique_id=1283194391]
+script = ExtResource("1_tbgi4")
+
+[node name="ParallaxBackground" parent="." unique_id=530716390 instance=ExtResource("2_tefeu")]
+
+[node name="Game" parent="." unique_id=549484077 instance=ExtResource("3_o6xl0")]
+
+[node name="Audio" parent="." unique_id=1312726989 instance=ExtResource("4_tipki")]
+
+[node name="UI" parent="." unique_id=989106212 instance=ExtResource("5_85g3d")]
